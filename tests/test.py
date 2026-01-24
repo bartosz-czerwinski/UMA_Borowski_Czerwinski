@@ -305,9 +305,7 @@ if __name__ == "__main__":
         {"path": "../datasets/mushroom/agaricus-lepiota.data", "target": 0, "name": "Mushroom"},
         {"path": "../datasets/breast-cancer/breast-cancer.data", "target": 0, "name": "Breast Cancer"} 
     ]
-    
-    if not datasets_config:
-        print("Nie zdefiniowano ścieżek do plików CSV w `datasets_config`. Uzupełnij je w skrypcie.")
+
     
     for ds in datasets_config:
         df, target, feats = load_and_preprocess_data(ds["path"], ds["target"], ds["name"])
